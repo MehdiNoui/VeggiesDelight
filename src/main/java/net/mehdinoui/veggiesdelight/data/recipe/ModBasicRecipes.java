@@ -206,7 +206,7 @@ public class ModBasicRecipes {
         ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, ModItems.CAULIFLOWER_BREAD.get(),1)
                 .requires(VDCommonTags.CROPS_CAULIFLOWER)
                 .requires(VDCommonTags.CROPS_CAULIFLOWER)
-                .requires(Items.WHEAT)
+                .requires(Tags.Items.CROPS_WHEAT)
                 .unlockedBy("has_wheat", hasItems(Items.WHEAT))
                 .save(output, ResourceLocation.fromNamespaceAndPath(VeggiesDelight.MOD_ID,"cauliflower_bread"));
         ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, ModItems.VEGETARIAN_BURGER.get(),1)
@@ -242,7 +242,7 @@ public class ModBasicRecipes {
         ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, ModItems.TURNIP_MUTTON_SKEWER.get(),1) // Added missing Turnip Mutton Skewer
                 .requires(CommonTags.Items.FOODS_COOKED_MUTTON)
                 .requires(VDCommonTags.CROPS_TURNIP)
-                .requires(Items.STICK)
+                .requires(Tags.Items.RODS_WOODEN)
                 .unlockedBy("has_turnip", hasItems(ModItems.TURNIP.get()))
                 .save(output, ResourceLocation.fromNamespaceAndPath(VeggiesDelight.MOD_ID,"turnip_mutton_skewer"));
         ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, ModItems.STUFFED_ZUCCHINI_BOAT.get(),1) // Added missing Stuffed Zucchini Boat
@@ -305,7 +305,7 @@ public class ModBasicRecipes {
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.SWEET_POTATO_DOUGH.get(),3)
                 .requires(VDCommonTags.CROPS_SWEET_POTATO)
                 .requires(VDCommonTags.CROPS_SWEET_POTATO)
-                .requires(Items.WHEAT)
+                .requires(Tags.Items.CROPS_WHEAT)
                 .requires(Tags.Items.EGGS)
                 .unlockedBy("has_sweet_potato", hasItems(ModItems.SWEET_POTATO.get()))
                 .save(output, ResourceLocation.fromNamespaceAndPath(VeggiesDelight.MOD_ID,"sweet_potato_dough_from_eggs"));
@@ -337,7 +337,7 @@ public class ModBasicRecipes {
                 .requires(Tags.Items.DRINKS_MILK)
                 .requires(Items.SUGAR)
                 .requires(Tags.Items.EGGS)
-                .requires(Items.WHEAT)
+                .requires(Tags.Items.CROPS_WHEAT)
                 .requires(Tags.Items.CROPS_CARROT)
                 .requires(Tags.Items.CROPS_CARROT)
                 .requires(Tags.Items.CROPS_CARROT)

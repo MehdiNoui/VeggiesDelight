@@ -9,7 +9,7 @@
       "tag": "c:crops/cauliflower"
     },
     {
-      "item": "minecraft:wheat"
+      "tag": "c:crops/wheat"
     }
   ],
   "result": {

@@ -18,7 +18,7 @@
       "tag": "c:eggs"
     },
     {
-      "item": "minecraft:wheat"
+      "tag": "c:crops/wheat"
     },
     {
       "tag": "c:crops/carrot"

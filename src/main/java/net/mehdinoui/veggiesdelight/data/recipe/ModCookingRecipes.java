@@ -140,7 +140,7 @@ public class ModCookingRecipes {
 
         CookingPotRecipeBuilder.cookingPotRecipe(ModItems.ROASTED_VEGETABLES.get(), 1, NORMAL_COOKING, MEDIUM_EXP, Items.BOWL)
                 .addIngredient(Tags.Items.CROPS_POTATO)
-                .addIngredient(Items.CARROT)
+                .addIngredient(Tags.Items.CROPS_CARROT)
                 .addIngredient(CommonTags.Items.CROPS_ONION)
                 .addIngredient(CommonTags.Items.CROPS_TOMATO)
                 .addIngredient(Tags.Items.FOODS_VEGETABLE)
@@ -191,7 +191,7 @@ public class ModCookingRecipes {
 
         CookingPotRecipeBuilder.cookingPotRecipe(ModItems.TURNIP_BEEF_STEW.get(), 1, NORMAL_COOKING, MEDIUM_EXP, Items.BOWL)
                 .addIngredient(VDCommonTags.CROPS_TURNIP)
-                .addIngredient(Items.CARROT)
+                .addIngredient(Tags.Items.CROPS_CARROT)
                 .addIngredient(CommonTags.Items.FOODS_RAW_BEEF)
                 .unlockedByItems("has_turnip",ModItems.TURNIP.get())
                 .setRecipeBookTab(CookingPotRecipeBookTab.MEALS)
@@ -242,8 +242,8 @@ public class ModCookingRecipes {
     }
     private static void cookDrinks(RecipeOutput output) {
         CookingPotRecipeBuilder.cookingPotRecipe(ModItems.CARROT_JUICE.get(), 1, NORMAL_COOKING, MEDIUM_EXP, Items.GLASS_BOTTLE)
-                .addIngredient(Items.CARROT)
-                .addIngredient(Items.CARROT)
+                .addIngredient(Tags.Items.CROPS_CARROT)
+                .addIngredient(Tags.Items.CROPS_CARROT)
                 .addIngredient(Items.SUGAR)
                 .unlockedByItems("has_carrot",Items.CARROT)
                 .setRecipeBookTab(CookingPotRecipeBookTab.DRINKS)

@@ -6,7 +6,6 @@ import net.mehdinoui.veggiesdelight.common.tag.VDCommonTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.NonNullList;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CraftingBookCategory;
 import net.minecraft.world.item.crafting.CraftingInput;
 import net.minecraft.world.item.crafting.CustomRecipe;
@@ -31,7 +30,7 @@ public class SweetPotatoDoughRecipe extends CustomRecipe {
             if (!selectedStack.isEmpty()) {
                 if (selectedStack.is(VDCommonTags.CROPS_SWEET_POTATO)) {
                     sweetPotatoCount++;
-                } else if (selectedStack.is(Items.WHEAT)) {
+                } else if (selectedStack.is(Tags.Items.CROPS_WHEAT)) {
                     wheatCount++;
                 } else if (selectedStack.is(Tags.Items.BUCKETS_WATER)) {
                     if (!waterStack.isEmpty()) return false;

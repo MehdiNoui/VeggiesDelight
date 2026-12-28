@@ -7,5 +7,6 @@
       "loot_table_id": "minecraft:chests/simple_dungeon"
     }
   ],
-  "lootTable": "veggiesdelight:chests/vd_simple_dungeon"
+  "lootTable": "veggiesdelight:chests/vd_simple_dungeon",
+  "table": "veggiesdelight:chests/vd_simple_dungeon"
 }

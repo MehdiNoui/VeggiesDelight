@@ -7,5 +7,6 @@
       "loot_table_id": "minecraft:chests/shipwreck_supply"
     }
   ],
-  "lootTable": "veggiesdelight:chests/vd_shipwreck_supply"
+  "lootTable": "veggiesdelight:chests/vd_shipwreck_supply",
+  "table": "veggiesdelight:chests/vd_shipwreck_supply"
 }

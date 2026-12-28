@@ -7,5 +7,6 @@
       "loot_table_id": "minecraft:chests/village/village_plains_house"
     }
   ],
-  "lootTable": "veggiesdelight:chests/vd_village_plains_house"
+  "lootTable": "veggiesdelight:chests/vd_village_plains_house",
+  "table": "veggiesdelight:chests/vd_village_plains_house"
 }

@@ -7,5 +7,6 @@
       "loot_table_id": "minecraft:chests/village/village_snowy_house"
     }
   ],
-  "lootTable": "veggiesdelight:chests/vd_village_snowy_house"
+  "lootTable": "veggiesdelight:chests/vd_village_snowy_house",
+  "table": "veggiesdelight:chests/vd_village_snowy_house"
 }

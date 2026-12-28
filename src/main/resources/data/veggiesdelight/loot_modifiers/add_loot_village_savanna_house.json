@@ -7,5 +7,6 @@
       "loot_table_id": "minecraft:chests/village/village_savanna_house"
     }
   ],
-  "lootTable": "veggiesdelight:chests/vd_village_savanna_house"
+  "lootTable": "veggiesdelight:chests/vd_village_savanna_house",
+  "table": "veggiesdelight:chests/vd_village_savanna_house"
 }
